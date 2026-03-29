@@ -13,4 +13,4 @@ Display all available books
 
 Prevent duplicate book entries
 
-This project demonstrates practical usage of data structures, pointers, dynamic memory allocation, and linked list traversal, making it suitable for DSA learning and academic submissions.
+This project demonstrates practical usage of data structures, pointers, dynamic memory allocation, and linked list traversal, making it suitable for DSA learning and academic submissions. 
